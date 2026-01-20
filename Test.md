@@ -6,7 +6,7 @@ Commands to manage the Unit/Integration tests on the Workspace.
 
 ---
 
-### ![alt text](https://github.com/SackBart/Roblox-Terra/blob/develop/Images/MethodBlockSmall.png?raw=true) resetTests
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> resetTests
 **Aliases** <br>
 `testReset`, `resetTest`
 
@@ -18,7 +18,7 @@ Developer
 
 ---
 
-### ![alt text](https://github.com/SackBart/Roblox-Terra/blob/develop/Images/MethodBlockSmall.png?raw=true) startTests
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTests
 **Aliases** <br>
 `test`, `start`
 
@@ -30,7 +30,7 @@ Developer
 
 ---
 
-### ![alt text](https://github.com/SackBart/Roblox-Terra/blob/develop/Images/MethodBlockSmall.png?raw=true) startTestsAsync
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTestsAsync
 > [!CAUTION]
 > Expect Performance issues
 
