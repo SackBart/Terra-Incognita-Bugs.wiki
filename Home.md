@@ -1,3 +1,8 @@
+
+<img width="1239" height="256" alt="Screenshot 2026-01-20 235753" src="https://github.com/user-attachments/assets/306b758a-90ee-4319-8f37-9f27af8569ec" />
+
+---
+
 # Welcome
 This Wiki is used to provide more Information on how to use commands and which one are available.
 
