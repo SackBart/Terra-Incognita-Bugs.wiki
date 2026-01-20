@@ -1,0 +1,25 @@
+# Welcome
+This Wiki is used to provide more Information on how to use commands and which one are available.
+
+## How to execute Commands
+Press `F2` while in game, then a command bar should appear
+
+Any command can be typed and it will show possible results <br>
+Commands have aliases so they can be also typed <br>
+The command bar supports `tab` completion and `arrow key` navigation through the list of possible commands
+
+## Command Convention
+This format is used to thoroughly describe the functionality of a command.
+
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> commandName
+**Aliases** <br>
+What you can also type to run the command
+
+**Description** <br>
+A quick description on what the command can do
+
+**Arguments** <br>
+What the command needs to have it executed
+
+**Permission Level** <br>
+What Rank you need to execute the command
