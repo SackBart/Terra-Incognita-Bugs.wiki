@@ -1,4 +1,6 @@
-## Test
+Commands to manage the Unit/Integration tests on the Workspace.
+
+
 ### ![alt text](https://github.com/SackBart/Roblox-Terra/blob/develop/Images/MethodBlockSmall.png?raw=true) resetTests
 **Aliases** <br>
 `testReset`, `resetTest`
