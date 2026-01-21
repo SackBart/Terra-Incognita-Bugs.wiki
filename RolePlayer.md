@@ -7,7 +7,7 @@
 # Summary
 A General Class to make a character for the game
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> newRolePlayer `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> newRolePlayer 
 **Aliases** <br>
 `new`, `rolePlayer`, `n`
 
@@ -20,7 +20,7 @@ Makes a new RolePlayer for the player to use
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> destroyRolePlayer `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> destroyRolePlayer 
 **Aliases** <br>
 `destroy`, `d`, `rolePlayer`, `remove`
 
@@ -30,7 +30,7 @@ Removes RolePlayer from the player
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerApplyAvatar `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerApplyAvatar
 **Aliases** <br>
 `apply`, `avatar`, `a`, `applyAvatar`
 
@@ -50,7 +50,7 @@ AvatarName - The avatar to apply
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRevertAvatar `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRevertAvatar 
 **Aliases** <br>
 `revert`, `avatar`, `r`, `revertAvatar`
 
