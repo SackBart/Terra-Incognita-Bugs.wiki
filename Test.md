@@ -30,7 +30,7 @@ Developer
 
 ---
 
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTestsAsync `Performance Heavy`
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTestsAsync
 > [!CAUTION]
 > Expect Performance issues
 
