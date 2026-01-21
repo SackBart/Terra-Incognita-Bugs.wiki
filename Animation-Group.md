@@ -7,7 +7,7 @@ Interactions with the available Animation Groups from the Scavenger and the Kill
 
 ---
 
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> loadAnimationGroup `Not Implemented`
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> loadAnimationGroup 
 **Aliases** <br>
 `load`, `loadAnimation`, `animation`, `group`
 
@@ -28,7 +28,7 @@ Tester
 
 ---
 
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> resetAnimationGroup `Not Implemented`
+### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> resetAnimationGroup 
 **Aliases** <br>
 `reset`, `resetAnimation`, `animation`, `group`
 
