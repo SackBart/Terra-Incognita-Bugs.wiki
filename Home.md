@@ -28,3 +28,12 @@ What the command needs to have it executed
 
 **Permission Level** <br>
 What Rank you need to execute the command
+
+## Tags
+I sometimes put tags next to commands to tell special cases for them
+
+| Tag | Meaning |
+|---|---|
+|`Not Implemented` | I added the command to this wiki but it's not implemented yet |
+|`Disabled` | Kill-Switched the command because of instability |
+|`Performance Heavy` | Don't use this often |
