@@ -1,3 +1,9 @@
+# Pages
+## [Home](https://github.com/SackBart/Terra-Incognita-Bugs/wiki)
+## [Animation Group](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)
+## [RolePlayer](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/RolePlayer)
+## [Test](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Test)
+
 # Quick Links
 [Create an Issue/Bug](https://github.com/SackBart/Terra-Incognita-Bugs/issues/new) <br>
 [Issues/Bugs List](https://github.com/SackBart/Terra-Incognita-Bugs/issues) <br>
