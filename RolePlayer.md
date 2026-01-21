@@ -30,6 +30,9 @@ Tester
 
 **Description** <br>
 Applies an avatar on the character.
+> [!NOTE]
+> The command doesn't work back-to-back. <br>
+> In order to use another avatar, use `rolePlayerRevertAvatar` and then `rolePlayerApplyAvatar` again
 
 Available Avatars:
 - Scavenger
