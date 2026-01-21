@@ -14,7 +14,7 @@ Makes a new RolePlayer for the player to use
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerDestroy `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> destroyRolePlayer `Not Implemented`
 **Aliases** <br>
 `destroy`, `d`, `rolePlayer`
 
