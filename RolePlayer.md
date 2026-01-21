@@ -1,9 +1,7 @@
 # Summary
 A General Class to make a character for the game
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> newRolePlayer `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> newRolePlayer `Not Implemented`
 **Aliases** <br>
 `new`, `rolePlayer`, `n`
 
@@ -16,9 +14,7 @@ Makes a new RolePlayer for the player to use
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerDestroy `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerDestroy `Not Implemented`
 **Aliases** <br>
 `destroy`, `d`, `rolePlayer`
 
@@ -28,9 +24,7 @@ Removes RolePlayer from the player
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerApplyAvatar `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerApplyAvatar `Not Implemented`
 **Aliases** <br>
 `apply`, `avatar`, `a`, `applyAvatar`
 
@@ -47,9 +41,7 @@ AvatarName - The avatar to apply
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRevertAvatar `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRevertAvatar `Not Implemented`
 **Aliases** <br>
 `revert`, `avatar`, `r`, `revertAvatar`
 
@@ -59,9 +51,7 @@ Reverts the avatar back to the original character
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerToggleJump `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerToggleJump `Not Implemented`
 **Aliases** <br>
 `toggle`, `jump`, `t`, `j`, `toggleJump`
 
@@ -74,9 +64,7 @@ Enabled - If the character can jump
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerToggleWalkSpeed `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerToggleWalkSpeed `Not Implemented`
 **Aliases** <br>
 `toggle`, `walk`, `t`, `w`, `toggleWalkSpeed`
 
@@ -89,9 +77,7 @@ Enabled - If the Character gets the speed adjustment
 **Permission Level** <br>
 Tester
 
----
-
-### <img width="17" height="17" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerSetSpeed `Not Implemented`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerSetSpeed `Not Implemented`
 **Aliases** <br>
 `set`, `speed`, `s`, `setSpeed`
 
