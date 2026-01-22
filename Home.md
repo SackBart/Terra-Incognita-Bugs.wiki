@@ -37,3 +37,16 @@ I sometimes put tags next to commands to tell special cases for them
 |`Not Implemented` | I added the command to this wiki but it's not implemented yet |
 |`Disabled` | Kill-Switched the command because of instability |
 |`Performance Heavy` | Don't use this often |
+
+## Response Codes
+After each execution of a command that's reaching the client, a response Code will appear <br>
+at the beginning of the reply inside the command line.
+
+It's basically an **[HTTP Response Code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)**, but here's a table explaining what the code means
+
+| Response Code | Meaning |
+| --- | --- |
+| `200` | Successful execution |
+| `400` | Request is invalid |
+| `500` | Client did an error |
+| `504` | Client took too long to respond |
