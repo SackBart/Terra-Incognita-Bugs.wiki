@@ -5,7 +5,7 @@
 ---
 
 # Summary
-Interactions with the available Animation Groups from the Scavenger and the Killers
+The ability to let the camera behave differently
 
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> enableFirstPerson
 **Aliases** <br>
