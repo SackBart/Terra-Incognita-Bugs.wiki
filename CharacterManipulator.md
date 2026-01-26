@@ -1,4 +1,4 @@
-<img width="1206" height="457" alt="CharacterManipulator" src="https://github.com/user-attachments/assets/2bed4217-5ac1-4408-9f3b-bf1901b35fce" />
+<img width="1206" height="257" alt="CharacterManipulator" src="https://github.com/user-attachments/assets/2bed4217-5ac1-4408-9f3b-bf1901b35fce" />
 
 ---
 
