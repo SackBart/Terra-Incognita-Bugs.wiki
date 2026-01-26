@@ -35,6 +35,7 @@ I sometimes put tags next to commands to tell special cases for them
 | Tag | Meaning |
 |---|---|
 |`Not Implemented` | I added the command to this wiki but it's not implemented yet |
+|`Not live` | I implemented the command but it's not available on the current servers |
 |`Disabled` | Kill-Switched the command because of instability |
 |`Performance Heavy` | Don't use this often |
 
