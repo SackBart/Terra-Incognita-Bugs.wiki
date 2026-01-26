@@ -5,7 +5,7 @@
 # Summary
 Ways to change properties of the character
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleHeadTilt `Not live`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleHeadTilt 
 **Aliases** <br>
 `t`, `toggle`, `head`, `headTilt`
 
