@@ -12,7 +12,7 @@ Commands to manage the Unit/Integration tests on the Workspace.
 Resets the Platform back to Idle, as well removes the error message
 
 **Permission Level** <br>
-Developer
+Tester
 
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTests
 **Aliases** <br>
@@ -22,7 +22,7 @@ Developer
 Starts all Tests
 
 **Permission Level** <br>
-Developer
+Tester
 
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> startTestsAsync
 > [!CAUTION]
@@ -35,4 +35,4 @@ Developer
 Starts all Tests at the same time. 
 
 **Permission Level** <br>
-Developer
+Tester
