@@ -38,6 +38,7 @@ I sometimes put tags next to commands to tell special cases for them
 |`Not live` | I implemented the command but it's not available on the current servers |
 |`Disabled` | Kill-Switched the command because of instability |
 |`Performance Heavy` | Don't use this often |
+|`Broken` | It doesn't work as intended or doesn't work at all |
 
 ## Response Codes
 After each execution of a command that's reaching the client, a response Code will appear <br>
