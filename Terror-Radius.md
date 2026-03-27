@@ -5,6 +5,15 @@
 # Summary
 Giving terror radius's to rigs and hearing them when getting close to it.
 
+# Explanation on the terror radius
+<img width="637" height="661" alt="grafik" src="https://github.com/user-attachments/assets/1b06aa89-e978-4940-856b-7ca388eda31c" />
+
+A terror radius has 3 layers. And the 3rd layer is on the target/rig.
+
+The Layer x Start is an attribute used to determine the size of each layer so you can view the layer start variable from outside to inside.
+
+
+
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> showTerrorRadius
 **Aliases** <br>
 `show`, `t`, `terror`
