@@ -1,7 +1,7 @@
 # Pages
 ### [Home](https://github.com/SackBart/Terra-Incognita-Bugs/wiki)
 ### [Terror Radius](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Terror-Radius)
-### [Animation Group (Broken)](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)
+### [Animation Group](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)
 ### [RolePlayer](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/RolePlayer)
 ### [Test](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Test)
 ### [Camera Manipulator](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Camera-Manipulator)
