@@ -5,7 +5,7 @@
 # Summary
 Interactions with the available Animation Groups from the Scavenger and the Killers
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> loadAnimationGroup 
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> loadAnimationGroup `Broken` 
 **Aliases** <br>
 `load`, `loadAnimation`, `animation`, `group`
 
@@ -24,7 +24,7 @@ Group - The Group to load
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> resetAnimationGroup 
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> resetAnimationGroup `Broken`
 **Aliases** <br>
 `reset`, `resetAnimation`, `animation`, `group`
 
