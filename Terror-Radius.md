@@ -95,7 +95,7 @@ Sets a config for the global terror radius
 - `MAX_VOLUME`: How loud one layer can be on max <br>
 - `RADIUS_START`: When the layer starts relative to the target that holds the terror radius. Condition: L3_end < L3 < L2 < L1 <br>
 - `RADIUS_END_L3`: Where the whole terror radius ends <br>
-- `SOUND_ID`: Every sound id <br>
+- `SOUND_ID`: Every sound id. Only the number is required <br>
 - `STRATEGY`: How the terror radius is going to be played. Available: LAYER, FADE, DEFAULT <br>
 
 Arguments to pass:
