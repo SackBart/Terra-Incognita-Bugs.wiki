@@ -6,13 +6,18 @@
 Giving terror radius's to rigs and hearing them when getting close to it.
 
 # Explanation on the terror radius
-<img width="637" height="661" alt="grafik" src="https://github.com/user-attachments/assets/1b06aa89-e978-4940-856b-7ca388eda31c" />
+<img width="670" height="638" alt="grafik" src="https://github.com/user-attachments/assets/194bc5d9-52dc-453f-84b9-d667f30070ea" />
 
+
+### Summary
 A terror radius has 3 layers. And the 3rd layer is on the target/rig.
 
+### General description
 The Layer x Start is an attribute used to determine the size of each layer so you can view the layer start variable from outside to inside.
 
-
+### Additional information
+The blue highlighted area is the scope of each layer from 0 to 1. That is used to determine the volume of each sound on strategy LAYER: Base volume * scope = Real volume <br>
+That scope exceeds outside the layer too so you'll still get the scope 1 on layer 1 when you're on layer 2 or 3. That's why all layer sounds will play when on layer 3
 
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> showTerrorRadius
 **Aliases** <br>
