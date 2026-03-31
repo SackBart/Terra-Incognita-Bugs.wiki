@@ -22,7 +22,7 @@ You can only make footsteps if `CanDoFootstep` is set to true and if you have se
 Toggles the ability to do a footstep on yourself
 
 **Arguments** <br>
-Enabled: boolean - Whether it should be enabled or not
+`Enabled: boolean` - Whether it should be enabled or not
 
 **Permission Level** <br>
 Tester
@@ -35,7 +35,7 @@ Tester
 Toggles the ability to hear a footstep in general
 
 **Arguments** <br>
-Enabled: boolean - Whether it should be enabled or not
+`Enabled: boolean` - Whether it should be enabled or not
 
 **Permission Level** <br>
 Tester
@@ -49,8 +49,8 @@ Tester
 Toggles the ability to hear a footstep in general on a person
 
 **Arguments** <br>
-Player: player - The player to set that toggle to <br>
-Enabled: boolean - Whether it should be enabled or not
+`Player: player` - The player to set that toggle to <br>
+`Enabled: boolean` - Whether it should be enabled or not
 
 **Permission Level** <br>
 Developer
@@ -63,8 +63,8 @@ Developer
 Toggles the ability to do a footstep on anyone
 
 **Arguments** <br>
-Player: player - The player to set that toggle to <br>
-Enabled: boolean - Whether it should be enabled or not
+`Player: player` - The player to set that toggle to <br>
+`Enabled: boolean` - Whether it should be enabled or not
 
 **Permission Level** <br>
 Developer
