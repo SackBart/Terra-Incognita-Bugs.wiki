@@ -49,7 +49,7 @@ Tester
 Toggles the ability to hear a footstep in general on a person
 
 **Arguments** <br>
-Player: player - The player to set that toggle to
+Player: player - The player to set that toggle to <br>
 Enabled: boolean - Whether it should be enabled or not
 
 **Permission Level** <br>
@@ -63,7 +63,7 @@ Developer
 Toggles the ability to do a footstep on anyone
 
 **Arguments** <br>
-Player: player - The player to set that toggle to
+Player: player - The player to set that toggle to <br>
 Enabled: boolean - Whether it should be enabled or not
 
 **Permission Level** <br>
