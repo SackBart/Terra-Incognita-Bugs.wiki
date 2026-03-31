@@ -1,5 +1,6 @@
 # Pages
 ### [Home](https://github.com/SackBart/Terra-Incognita-Bugs/wiki)
+### [Footsteps](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Footsteps)
 ### [Terror Radius](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Terror-Radius)
 ### [Animation Group](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)
 ### [RolePlayer](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/RolePlayer)
