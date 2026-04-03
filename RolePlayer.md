@@ -101,3 +101,24 @@ Speed - The speed to set
 
 **Permission Level** <br>
 Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerInitSpeedAdjustment
+**Aliases** <br>
+`init`, `speed`, `role`
+
+**Description** <br>
+Initiates the speed adjustment module
+
+**Permission Level** <br>
+Tester
+
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRemoveSpeedAdjustment
+**Aliases** <br>
+`remove`, `speed`, `role`
+
+**Description** <br>
+Removes the speed adjustment module
+
+**Permission Level** <br>
+Tester
