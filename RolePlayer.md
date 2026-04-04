@@ -149,6 +149,9 @@ Tester
 **Description** <br>
 Initiates the speed adjustment module
 
+> [!IMPORTANT]
+> Load an AnimationGroup first. Any Group is possible
+
 **Permission Level** <br>
 Tester
 
