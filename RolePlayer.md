@@ -73,6 +73,46 @@ Enabled - If the character can jump
 **Permission Level** <br>
 Tester
 
+---
+
+# Speed stuff
+
+---
+
+# Information
+## Calculation of the speed
+n is the amount of haste inside the list
+
+<img width="547" height="114" alt="image" src="https://github.com/user-attachments/assets/7c0de2ac-f571-4c92-a6ea-3aa4e00f5cd1" />
+
+What this means is for each haste with a decimal percentage [1] it gets added to the base speed.
+
+Example: haste1 = 0.5, haste2 = 0.3, baseSpeed = 10
+
+<img width="634" height="151" alt="image" src="https://github.com/user-attachments/assets/141288c7-10d2-4f93-abac-e602953e901d" />
+
+
+[1] Decimal percentage => 0.5 which is 50% so to go from percentage to decimal, do: x/100, whereas x is the percentage number
+
+
+## Haste
+Each haste has its own identifier (Id) that can be accessed via commands. 
+
+For example if I add 0.5 haste with the Id "Custom", I can later change the value to something else with the same Id. 
+
+You can also add more haste with different Id's. Id's can also be negative.
+
+## BaseSpeed
+BaseSpeed is the walkSpeed of the character when no haste is applied. Different behaviours like walk, crouch or run have different base speeds.
+
+> [!IMPORTANT]
+> Killers have the behaviour `Walk` and `Run` 
+>
+> and Scavengers have the behaviour `Walk`, `Run` and `Crouch`
+>
+> So use that when changing their BaseSpeed! 
+
+
 # <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerToggleWalkSpeed `Not Implemented`
 **Aliases** <br>
 `toggle`, `walk`, `t`, `w`, `toggleWalkSpeed`
@@ -119,6 +159,81 @@ Tester
 
 **Description** <br>
 Removes the speed adjustment module
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerSetHaste
+**Aliases** <br>
+`set`, `rolePlayer`, `haste`
+
+**Arguments** <br>
+`ID: string` - The unique id to that haste <br>
+`Haste: number` - The additional speed for that player (Decimal percentage)
+
+**Description** <br>
+Sets a haste to the player with a unique identifier
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerModifyHaste
+**Aliases** <br>
+`modify`, `rolePlayer`, `haste`
+
+**Arguments** <br>
+`ID: string` - The unique id to that haste <br>
+`Haste: number` - The new haste for that player (Decimal percentage)
+
+**Description** <br>
+Modifies the haste with the given id for the player
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRemoveHaste
+**Aliases** <br>
+`remove`, `rolePlayer`, `haste`
+
+**Arguments** <br>
+`ID: string` - The unique id to that haste <br>
+
+**Description** <br>
+Removes haste with the given id from the player
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerRemoveAllHaste
+**Aliases** <br>
+`remove`, `rolePlayer`, `haste`
+
+**Description** <br>
+Removes all haste from the player
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerSetBaseSpeed
+**Aliases** <br>
+`set`, `rolePlayer`, `speed`, `base`
+
+**Arguments** <br>
+`Behaviour: string` - The behaviour of the character <br>
+`Speed: number` - The speed for that behaviour
+
+**Description** <br>
+Sets a base walk speed on the corresponding behaviour
+
+**Permission Level** <br>
+Tester
+
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> rolePlayerSetDefaultBaseSpeed
+**Aliases** <br>
+`set`, `rolePlayer`, `default`, `speed`, `base`
+
+**Description** <br>
+Sets the base speed back to default
 
 **Permission Level** <br>
 Tester
