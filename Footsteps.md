@@ -14,7 +14,7 @@ There are 2 Configurations for the player:
 
 You can only make footsteps if `CanDoFootstep` is set to true and if you have set an **[AnimationGroup](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)**
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstep `Broken``Broken`
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstep `Broken`
 **Aliases** <br>
 `t`, `toggle`, `foot`, `footstep`
 
