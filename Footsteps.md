@@ -14,7 +14,7 @@ There are 2 Configurations for the player:
 
 You can only make footsteps if `CanDoFootstep` is set to true and if you have set an **[AnimationGroup](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Animation-Group)**
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstep
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstep `Broken``Broken`
 **Aliases** <br>
 `t`, `toggle`, `foot`, `footstep`
 
@@ -27,7 +27,7 @@ Toggles the ability to do a footstep on yourself
 **Permission Level** <br>
 Tester
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanHearFootstep
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanHearFootstep `Broken`
 **Aliases** <br>
 `t`, `toggle`, `foot`, `footstep`
 
@@ -41,7 +41,7 @@ Toggles the ability to hear a footstep in general
 Tester
 
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanHearFootstepOn
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanHearFootstepOn `Broken`
 **Aliases** <br>
 `t`, `toggle`, `foot`, `footstep`
 
@@ -55,7 +55,7 @@ Toggles the ability to hear a footstep in general on a person
 **Permission Level** <br>
 Developer
 
-# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstepOn
+# <img width="25" height="25" alt="MethodBlock" src="https://github.com/user-attachments/assets/c77cfb71-6b55-4361-8442-1bb2ea1cb5bb" /> toggleCanDoFootstepOn `Broken`
 **Aliases** <br>
 `t`, `toggle`, `foot`, `footstep`
 
