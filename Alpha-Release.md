@@ -13,7 +13,6 @@ In this page you can find every Information about the Features and how to intera
 # Recommended Commands
 
 - [Terror Radius](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Terror-Radius) <br>
-(All the other commands in the list are in progress, but not needed for finding bugs)
 
 - `toggleScavenger [Player] [enabled (1/0)]`  <br>
 Let's a player become or not become a Scavenger. 
@@ -27,6 +26,10 @@ Let's a player become or not become a Killer, in that case the Golem.
 
 - `startTestsAsync` <br>
 Starts all automatic Tests.
+
+> [!NOTE]
+> All other Commands are also available, but are not really needed to do debugging. 
+> I haven't used them in a while.
 
 # Map
 The Map contains all features we have implemented so far and they're spread around the map. Each Feature contains a Sign and gives a brief description of what it can do.
