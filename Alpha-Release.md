@@ -27,6 +27,7 @@ You can copy and paste this form and fill it out in the issue.
 ```
 
 # Recommended Commands
+Open/Close the Command bar with the Key `F2`
 
 - [Terror Radius](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Terror-Radius) <br>
 
