@@ -10,6 +10,22 @@ In this page you can find every Information about the Features and how to intera
 > [!CAUTION]
 > Don't use Reset on the settings, I didn't disable it yet.
 
+# Reporting Bugs
+If you found a bug, then refer to this form and report it in the [Issues](https://github.com/SackBart/Terra-Incognita-Bugs/issues) (You need an account for that). [Create an Issue right now](https://github.com/SackBart/Terra-Incognita-Bugs/issues/new). <br>
+You can copy and paste this form and fill it out in the issue.
+
+```
+## Describe the Issue 
+
+## Expected Behaviour
+
+## Actual Behaviour
+
+## Steps to reproduce
+
+## Additional Files worth sharing
+```
+
 # Recommended Commands
 
 - [Terror Radius](https://github.com/SackBart/Terra-Incognita-Bugs/wiki/Terror-Radius) <br>
@@ -30,6 +46,9 @@ Starts all automatic Tests.
 > [!NOTE]
 > All other Commands are also available, but are not really needed to do debugging. 
 > I haven't used them in a while.
+
+> [!NOTE]
+> Cmdr, the module I use to execute commands, supports autofill, so you can press Tab to autofill commands
 
 # Map
 The Map contains all features we have implemented so far and they're spread around the map. Each Feature contains a Sign and gives a brief description of what it can do.
